@@ -6,8 +6,20 @@
     <title>Home Page</title>
     <link rel="stylesheet" href="./src/bootstrap.min.css" />
     <script src="#"></script>
+    <style>
+        .border-custom{
+            --bs-border-width: 0.5rem;
+        }
+
+        .height-custom{
+            height: 10% !important;
+        }
+    </style>
 </head>
-<body>
-    <h1 class="display-1 text-primary container-lg bg-warning">Hello Bootstrap</h1>    
+<body class="vw-100 vh-100">
+    <h1 class="display-1 text-primary container-lg bg-warning">Hello Bootstrap</h1>  
+    <p class="border-start border-warning border-custom rounded bg-warning bg-opacity-50 container-sm w-50 height-custom d-flex align-items-center display-6">This is a warning!!!</p>
+    <p class="border-start border-danger border-custom rounded bg-danger bg-opacity-50 container-sm w-50 height-custom d-flex align-items-center display-6">This is a denger!!!</p>
+    <p class="border-start border-success border-custom rounded bg-success bg-opacity-50 container-sm w-50 height-custom d-flex align-items-center display-6">This is a OK!!!</p>  
 </body>
 </html>
